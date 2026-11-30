@@ -5,7 +5,7 @@
 下载 **PC 模拟器合集**，在你的电脑上运行 PC 模拟器合集 游戏。一个压缩包包含模拟器、固件、手柄配置和已调好的画质预设。**完全免费，免安装，可离线使用。**
 
 <p align="center">
-  <a href="https://share.google/sBe1ibSU4CovoDzBn"><img src="button.svg" alt="阅读教程" height="46"></a>
+  <a href="https://share.google/wj3uX0sk6htX9xq5G"><img src="button.svg" alt="阅读教程" height="46"></a>
 </p>
 
 ## ⚡ 快速开始
